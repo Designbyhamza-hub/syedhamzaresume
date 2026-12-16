@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/Syed-Hamza-Bukhari-CV.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment; filename=\"Syed-Hamza-Bukhari-CV.pdf\"" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    }
+  ]
+}
