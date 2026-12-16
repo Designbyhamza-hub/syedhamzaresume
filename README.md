@@ -19,3 +19,5 @@ Replace `Syed-Hamza-Bukhari-CV.pdf` with the new file (keep the same name) and p
 ## Run locally
 
 Open `index.html` in a browser, or run `npx serve .` in this folder.
+
+_Deployed on Vercel from the `main` branch._
