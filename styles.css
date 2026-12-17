@@ -223,6 +223,10 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
   .contact-card{padding:32px}
   .footer-inner{flex-direction:column;padding:0 24px;text-align:center}
 }
+@media (max-width:359px){
+  .name{font-size:44px}
+  h2{font-size:32px}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
