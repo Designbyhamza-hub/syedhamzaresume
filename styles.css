@@ -137,7 +137,7 @@ h2{font-family:Geist,sans-serif;font-weight:800;font-size:51.2px;line-height:1.2
 .tool li::before{content:"";width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3);flex:none}
 
 /* education */
-.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .edu{padding:32px;display:flex;flex-direction:column;gap:20px}
 .edu-date{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.3)}
 .edu h3{margin-top:8px;font-family:Geist,sans-serif;font-weight:600;font-size:18px;line-height:28px}
@@ -202,6 +202,8 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
   h2{font-size:44px}
   .about-row{grid-template-columns:1fr}
   .tool-grid{grid-template-columns:1fr 1fr}
+  .edu-grid{grid-template-columns:1fr 1fr}
+  .edu-grid .edu:first-child{grid-column:1 / -1}
   .contact-row{grid-template-columns:1fr;gap:24px}
 }
 @media (max-width:767px){
@@ -218,6 +220,7 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
   .section-sm .container{gap:48px}
   h2{font-size:36px}
   .facts,.skill-grid,.tool-grid,.edu-grid,.lang-grid{grid-template-columns:1fr}
+  .edu-grid .edu:first-child{grid-column:auto}
   .stats{grid-template-columns:1fr 1fr}
   .stat{padding:24px}
   .stat strong{font-size:36px;line-height:40px}
