@@ -23,7 +23,7 @@ ul{list-style:none}
 .menu-btn .i-close{display:none}
 .nav.open .menu-btn .i-open{display:none}
 .nav.open .menu-btn .i-close{display:block}
-.menu-panel{display:none;padding:0 24px 16px;border-top:1px solid rgba(255,255,255,.05)}
+.menu-panel{display:none;max-width:1280px;margin:0 auto;padding:0 40px 16px;border-top:1px solid rgba(255,255,255,.05)}
 .menu-panel a{display:flex;align-items:center;gap:6px;padding:12px 0;font-size:15px;color:rgba(255,255,255,.6);border-bottom:1px solid rgba(255,255,255,.05)}
 .nav.open .menu-panel{display:block}
 
@@ -182,6 +182,9 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
   .nav-links,.btn-hire{display:none}
   .menu-btn{display:flex}
 }
+@media (min-width:1024px) and (max-width:1199px){
+  .name{font-size:80px}
+}
 @media (max-width:1023px){
   .hero-inner{grid-template-columns:1fr;gap:64px;padding:112px 40px 96px}
   .hero-text,.hero-photo{grid-column:auto}
@@ -197,6 +200,7 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
 }
 @media (max-width:767px){
   .nav-bar{padding:0 24px}
+  .menu-panel{padding:0 24px 16px}
   .hero-inner{padding:48px 24px 96px;gap:48px}
   .name{font-size:52px}
   .hello{font-size:20px;line-height:28px}
