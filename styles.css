@@ -13,7 +13,7 @@ ul{list-style:none}
 .nav.scrolled,.nav.open{background:rgba(9,9,9,.9);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom-color:rgba(255,255,255,.05)}
 .nav-bar{max-width:1280px;height:64px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500;color:rgba(255,255,255,.8)}
-.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 50%}
+.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 30%}
 .nav-links{display:flex;align-items:center;gap:4px}
 .nav-links a{display:flex;align-items:center;gap:4px;padding:8px 16px;font-size:14px;color:rgba(255,255,255,.5);transition:color .2s}
 .nav-links a:hover{color:#fff}
@@ -178,7 +178,7 @@ a.c-item:hover{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1
 .footer{padding:40px 0;border-top:1px solid rgba(255,255,255,.05)}
 .footer-inner{max-width:1280px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .f-brand{display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(255,255,255,.3)}
-.f-brand img{width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:50% 50%}
+.f-brand img{width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:50% 30%}
 .socials{display:flex;gap:8px}
 .socials a{width:36px;height:36px;border-radius:28px;border:1px solid rgba(255,255,255,.1);display:grid;place-items:center;color:rgba(255,255,255,.4);transition:background .2s,color .2s}
 .socials a:hover{background:rgba(255,255,255,.06);color:rgba(255,255,255,.8)}
